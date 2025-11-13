@@ -1,0 +1,16 @@
+{
+  "name": "lol-pdf-extractor",
+  "version": "1.0.0",
+  "description": "Extract CPG PDF to markdown and JSON",
+  "main": "extract-pdf.js",
+  "type": "module",
+  "scripts": {
+    "extract": "node extract-pdf.js"
+  },
+  "dependencies": {
+    "pdf-parse": "^1.1.1",
+    "pdf.js-extract": "^0.2.1",
+    "turndown": "^7.1.2"
+  },
+  "devDependencies": {}
+}

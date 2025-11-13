@@ -1,0 +1,18 @@
+📄 UPLOAD YOUR PDF FILE HERE
+================================
+
+Please upload the file:
+  2025-CPG-DIGITAL_Final_Secure.pdf
+
+To this directory:
+  /home/user/LoL/
+
+Then run:
+  npm run extract
+
+The extraction script will process the PDF and generate:
+  - output/extracted-content.md (Markdown format)
+  - output/extracted-content.json (Full JSON)
+  - output/database.json (Structured database)
+
+See README.md for more details.
